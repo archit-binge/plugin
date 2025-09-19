@@ -1,0 +1,71 @@
+{
+  "kind": "collectionType",
+  "collectionName": "keyword_management_keywords",
+  "info": {
+    "singularName": "keyword",
+    "pluralName": "keywords",
+    "displayName": "Keyword",
+    "description": "Keywords for job scraping operations"
+  },
+  "options": {
+    "draftAndPublish": false,
+    "comment": ""
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "keyword": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200,
+      "unique": true,
+      "configurable": false
+    },
+    "category": {
+      "type": "string",
+      "required": false,
+      "maxLength": 100,
+      "configurable": false
+    },
+    "description": {
+      "type": "text",
+      "required": false,
+      "configurable": false
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true,
+      "configurable": false
+    },
+    "priority": {
+      "type": "enumeration",
+      "enum": ["low", "medium", "high"],
+      "default": "medium",
+      "configurable": false
+    },
+    "searchVolume": {
+      "type": "integer",
+      "min": 0,
+      "default": 0,
+      "configurable": false,
+      "description": "Estimated search volume for this keyword"
+    },
+    "lastUsed": {
+      "type": "datetime",
+      "configurable": false,
+      "description": "Last time this keyword was used in scraping"
+    },
+    "usageCount": {
+      "type": "integer",
+      "min": 0,
+      "default": 0,
+      "configurable": false,
+      "description": "Number of times this keyword has been used"
+    },
+    "tags": {
+      "type": "json",
+      "default": [],
+      "configurable": false,
+      "description": "Additional tags for categorization"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+# strapi-plugin-keyword-management

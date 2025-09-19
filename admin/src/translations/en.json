@@ -1,0 +1,6 @@
+{
+  "plugin.name": "Keyword Management",
+  "plugin.description": "Manage keywords for job scraping operations",
+  "homepage.title": "Welcome to Keyword Management",
+  "homepage.description": "This plugin helps you manage keywords for job scraping operations"
+}
