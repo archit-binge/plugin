@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "packages": {
+    "strapi-plugin-keyword-management": {
+      "signature": "e501a6d839872592642c171560188c4c",
+      "link": true
+    }
+  }
+}
